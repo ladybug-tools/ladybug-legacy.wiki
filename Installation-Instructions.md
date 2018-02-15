@@ -20,11 +20,11 @@
 
 ### HONEYBEE
 
-6. Install Radiance to C:\Radiance by downloading it from [this link](https://github.com/NREL/Radiance/releases/download/5.0.a.12/radiance-5.0.a.12-win64.exe) and running the exe.
+6. Install Radiance to C:\Radiance by downloading it from [this link](https://github.com/NREL/Radiance/releases/tag/5.1.0) and running the exe.
 
 7. Install Daysim 4.0 for Windows to C:\DAYSIM by downloading it at [this link](http://daysim.ning.com/page/download) and running the exe.
 
-8. Install the Latest OpenStudio by downloading and running the .exe file from [this link](https://github.com/NREL/OpenStudio/releases/tag/v1.12.0).
+8. Install the Latest OpenStudio by downloading and running the .exe file from [this link](https://github.com/NREL/OpenStudio/releases/tag/v2.4.0).
 
 9. Finally, copy [falsecolor2.exe](https://github.com/mostaphaRoudsari/honeybee/blob/master/resources/falsecolor2.exe?raw=true) to C:\Radiance\bin
 
