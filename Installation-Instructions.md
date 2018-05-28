@@ -11,7 +11,7 @@
 
 2. Open Rhino and type "Grasshopper" into the command line (without quotations). Wait for grasshopper to load.
 
-3. Install GHPython 0.6.0.3 by downloading the file [here](http://www.food4rhino.com/project/ghpython?ufh) and drag the .gha file onto the Grasshopper canvas.
+3. Install GHPython 0.6.0.3 by downloading the file [here](http://www.food4rhino.com/app/ghpython) and drag the .gha file onto the Grasshopper canvas.
 
 4. Select and drag all of the userObject files (downloaded from Food4Rhino) onto your Grasshopper canvas. You should see Ladybug and Honeybee appear as tabs on the grasshopper tool bar.
 
