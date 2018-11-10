@@ -26,7 +26,9 @@
 
 8. Install the Latest OpenStudio by downloading and running the .exe file from [this link](https://github.com/NREL/OpenStudio/releases/tag/v2.5.0).
 
-9. Finally, copy [falsecolor2.exe](https://github.com/mostaphaRoudsari/honeybee/blob/master/resources/falsecolor2.exe?raw=true) to C:\Radiance\bin
+9. Install Berkeley Therm by downloading and running the .exe file from [this link](https://windows.lbl.gov/tools/therm/software-download).
+
+10. Finally, copy [falsecolor2.exe](https://github.com/mostaphaRoudsari/honeybee/blob/master/resources/falsecolor2.exe?raw=true) to C:\Radiance\bin
 
 
 You now have a fully-working version of Ladybug + Honeybee.  Get started visualizing weather data with [these video tutorials](https://www.youtube.com/playlist?list=PLruLh1AdY-Sj_XGz3kzHUoWmpWDXNep1O).
