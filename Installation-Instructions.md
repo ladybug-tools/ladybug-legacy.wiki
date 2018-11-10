@@ -1,6 +1,6 @@
 # Instructions for Installing Ladybug + Honeybee:
 
-##### Follow initial steps 0-5 for Ladybug functionality and additional 6-9 for full functionality.
+##### Follow initial steps 0-5 for Ladybug functionality and additional 6-10 for full functionality.
 
 
 ### LADYBUG
