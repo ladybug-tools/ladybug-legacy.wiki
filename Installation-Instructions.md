@@ -22,7 +22,7 @@
 
 6. Install Radiance to **C:\Radiance** by downloading it from [this link](https://github.com/NREL/Radiance/releases/tag/5.1.0) and running the exe. NOTE: The default installation path for Radiance is set to C:\Program Files(x86)\Radiance which should be modified to C:\Radiance.
 
-7. Install Daysim 4.0 for Windows to C:\DAYSIM by downloading it at [this link](http://daysim.ning.com/page/download) and running the exe.
+7. Install Daysim 4.0 for Windows to C:\DAYSIM by downloading it at [this link](http://daysim.ning.com/page/download) and running the exe. If that link is not accessible, please try [this link](https://github.com/sariths/radAux/raw/master/daysim/DaysimSetup4.0%20for%20windows.msi).
 
 8. Install the Latest OpenStudio by downloading and running the .exe file from [this link](https://github.com/NREL/OpenStudio/releases/tag/v2.5.0).
 
